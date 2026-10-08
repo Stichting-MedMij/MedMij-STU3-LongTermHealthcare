@@ -49,11 +49,11 @@ In het Overzicht Zorgaanbieder - Langdurige zorg heeft het overzichtsscherm van 
 
 **Figuur 2: Voorbeeld Overzicht Zorgaanbieder - Langdurige zorg**
 
-De acceptatiecriteria voor de overzichtsschermen van elke CIM is als volgt.
+De acceptatiecriteria voor de overzichtsschermen van elke CIM zijn als volgt.
 
 | Nr | Acceptatiecriteria |
 | --- | --- |
-| 1 | Standaard worden alle beschikbaar gestelde gegevens van de zorgaanbieders(s) overzichtelijk weergegeven, gesorteerd op datum van nieuw naar oud. |
+| 1 | Standaard worden alle beschikbaar gestelde gegevens van de zorgaanbieder(s) overzichtelijk weergegeven, gesorteerd op datum van nieuw naar oud. |
 | 2 | Je kunt zoeken op (delen van) de gegevens of op informatie uit de datavelden in het overzichtsscherm. De datum vormt hierop een uitzondering, omdat hiervoor al een periode kan worden opgegeven. |
 | 3 | Voor de datavelden in het overzichtsscherm is het mogelijk om te filteren op één of meerdere waarden. De datum vormt hierop een uitzondering, omdat hiervoor al een periode kan worden opgegeven. Ook datavelden die leiden tot een te lange lijst van filterwaarden vormen een uitzondering. |
 | 4 | Voor het datumveld in het overzichtsscherm kun je een specifieke periode selecteren. |
