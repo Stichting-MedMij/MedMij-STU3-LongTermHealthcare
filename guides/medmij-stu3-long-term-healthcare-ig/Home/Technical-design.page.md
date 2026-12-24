@@ -42,19 +42,19 @@ The table below gives an overview of all granular data services that are applica
 
 | Id | Data service name without version (English) | Data service name without version (Dutch) | Data service version |
 | --- | --- | --- | --- |
-| 900000404 | [Retrieve MedMij Core - Alert (zib2017/STU3)](https://simplifier.net/guide/medmij-stu3-core-ig/Home/Granular-Data-Service-Index/MedMij-Core-Alert?version=1.3.0) | Verzamelen MedMij Core - Alert (zib2017/STU3) | 1.0.0-rc.3 |
-| 900000401 | [Retrieve MedMij Core - Blood pressure (zib2017/STU3)](https://simplifier.net/guide/medmij-stu3-core-ig/Home/Granular-Data-Service-Index/MedMij-Core-BloodPressure?version=1.3.0) | Verzamelen MedMij Core - Bloeddruk (zib2017/STU3) | 1.0.0-rc.3 |
-| 900000402 | [Retrieve MedMij Core - Body height (zib2017/STU3)](https://simplifier.net/guide/medmij-stu3-core-ig/Home/Granular-Data-Service-Index/MedMij-Core-BodyHeight?version=1.3.0) | Verzamelen MedMij Core - Lichaamslengte (zib2017/STU3) | 1.0.0-rc.3 |
-| 900000409 | [Retrieve MedMij Core - Body temperature (zib2017/STU3)](https://simplifier.net/guide/medmij-stu3-core-ig/Home/Granular-Data-Service-Index/MedMij-Core-BodyTemperature?version=1.3.0) | Verzamelen MedMij Core - Lichaamstemperatuur (zib2017/STU3) | 1.0.0-rc.3 |
-| 900000403 | [Retrieve MedMij Core - Body weight (zib2017/STU3)](https://simplifier.net/guide/medmij-stu3-core-ig/Home/Granular-Data-Service-Index/MedMij-Core-BodyWeight?version=1.3.0) | Verzamelen MedMij Core - Lichaamsgewicht (zib2017/STU3) | 1.0.0-rc.3 |
-| 900000410 | [Retrieve MedMij Core - Fluid balance (zib2017/STU3)](https://simplifier.net/guide/medmij-stu3-core-ig/Home/Granular-Data-Service-Index/MedMij-Core-FluidBalance?version=1.3.0) | Verzamelen MedMij Core - Vochtbalans (zib2017/STU3) | 1.0.0-rc.3 |
-| 900000406 | [Retrieve MedMij Core - Living situation (zib2017/STU3)](https://simplifier.net/guide/medmij-stu3-core-ig/Home/Granular-Data-Service-Index/MedMij-Core-LivingSituation?version=1.3.0) | Verzamelen MedMij Core - Woonsituatie (zib2017/STU3) | 1.0.0-rc.3 |
-| 900000405 | [Retrieve MedMij Core - Nutrition advice (zib2017/STU3)](https://simplifier.net/guide/medmij-stu3-core-ig/Home/Granular-Data-Service-Index/MedMij-Core-NutritionAdvice?version=1.3.0) | Verzamelen MedMij Core - Voedingsadvies (zib2017/STU3) | 1.0.0-rc.3 |
-| 900000407 | [Retrieve MedMij Core - Payer (zib2017/STU3)](https://simplifier.net/guide/medmij-stu3-core-ig/Home/Granular-Data-Service-Index/MedMij-Core-Payer?version=1.3.0) | Verzamelen MedMij Core - Betaler (zib2017/STU3) | 1.0.0-rc.3 |
-| 900000412 | [Retrieve MedMij Core - Pulse rate (zib2017/STU3)](https://simplifier.net/guide/medmij-stu3-core-ig/Home/Granular-Data-Service-Index/MedMij-Core-PulseRate?version=1.3.0) | Verzamelen MedMij Core - Polsfrequentie (zib2017/STU3) | 1.0.0-rc.3 |
-| 900000411 | [Retrieve MedMij Core - Respiration (zib2017/STU3)](https://simplifier.net/guide/medmij-stu3-core-ig/Home/Granular-Data-Service-Index/MedMij-Core-Respiration?version=1.3.0) | Verzamelen MedMij Core - Ademhaling (zib2017/STU3) | 1.0.0-rc.3 |
+| 71 | [Retrieve MedMij Core - Alert (zib2017/STU3)](https://simplifier.net/guide/medmij-stu3-core-ig/Home/Granular-Data-Service-Index/MedMij-Core-Alert?version=1.3.0) | Verzamelen MedMij Core - Alert (zib2017/STU3) | 1.0.0 |
+| 72 | [Retrieve MedMij Core - Blood pressure (zib2017/STU3)](https://simplifier.net/guide/medmij-stu3-core-ig/Home/Granular-Data-Service-Index/MedMij-Core-BloodPressure?version=1.3.0) | Verzamelen MedMij Core - Bloeddruk (zib2017/STU3) | 1.0.0 |
+| 73 | [Retrieve MedMij Core - Body height (zib2017/STU3)](https://simplifier.net/guide/medmij-stu3-core-ig/Home/Granular-Data-Service-Index/MedMij-Core-BodyHeight?version=1.3.0) | Verzamelen MedMij Core - Lichaamslengte (zib2017/STU3) | 1.0.0 |
+| 74 | [Retrieve MedMij Core - Body temperature (zib2017/STU3)](https://simplifier.net/guide/medmij-stu3-core-ig/Home/Granular-Data-Service-Index/MedMij-Core-BodyTemperature?version=1.3.0) | Verzamelen MedMij Core - Lichaamstemperatuur (zib2017/STU3) | 1.0.0 |
+| 75 | [Retrieve MedMij Core - Body weight (zib2017/STU3)](https://simplifier.net/guide/medmij-stu3-core-ig/Home/Granular-Data-Service-Index/MedMij-Core-BodyWeight?version=1.3.0) | Verzamelen MedMij Core - Lichaamsgewicht (zib2017/STU3) | 1.0.0 |
+| 76 | [Retrieve MedMij Core - Fluid balance (zib2017/STU3)](https://simplifier.net/guide/medmij-stu3-core-ig/Home/Granular-Data-Service-Index/MedMij-Core-FluidBalance?version=1.3.0) | Verzamelen MedMij Core - Vochtbalans (zib2017/STU3) | 1.0.0 |
+| 77 | [Retrieve MedMij Core - Living situation (zib2017/STU3)](https://simplifier.net/guide/medmij-stu3-core-ig/Home/Granular-Data-Service-Index/MedMij-Core-LivingSituation?version=1.3.0) | Verzamelen MedMij Core - Woonsituatie (zib2017/STU3) | 1.0.0 |
+| 78 | [Retrieve MedMij Core - Nutrition advice (zib2017/STU3)](https://simplifier.net/guide/medmij-stu3-core-ig/Home/Granular-Data-Service-Index/MedMij-Core-NutritionAdvice?version=1.3.0) | Verzamelen MedMij Core - Voedingsadvies (zib2017/STU3) | 1.0.0 |
+| 79 | [Retrieve MedMij Core - Payer (zib2017/STU3)](https://simplifier.net/guide/medmij-stu3-core-ig/Home/Granular-Data-Service-Index/MedMij-Core-Payer?version=1.3.0) | Verzamelen MedMij Core - Betaler (zib2017/STU3) | 1.0.0 |
+| 80 | [Retrieve MedMij Core - Pulse rate (zib2017/STU3)](https://simplifier.net/guide/medmij-stu3-core-ig/Home/Granular-Data-Service-Index/MedMij-Core-PulseRate?version=1.3.0) | Verzamelen MedMij Core - Polsfrequentie (zib2017/STU3) | 1.0.0 |
+| 81 | [Retrieve MedMij Core - Respiration (zib2017/STU3)](https://simplifier.net/guide/medmij-stu3-core-ig/Home/Granular-Data-Service-Index/MedMij-Core-Respiration?version=1.3.0) | Verzamelen MedMij Core - Ademhaling (zib2017/STU3) | 1.0.0 |
 | 900000408 | {{pagelink: Encounter, text: Retrieve Long-term Healthcare - Encounter}} | Verzamelen Langdurige Zorg - Contact | 1.0.0-beta.3 |
-| 900000413 | {{pagelink: NursingReport, text: Retrieve Long-term Healthcare - Nursing report}} | Verzamelen Langdurige Zorg - Dagrapportage | 1.0.0-rc.3 |
+| 82 | {{pagelink: NursingReport, text: Retrieve Long-term Healthcare - Nursing report}} | Verzamelen Langdurige Zorg - Dagrapportage | 1.0.0 |
 
 **Table 2: Granular data services applicable for BgLZ+**
 

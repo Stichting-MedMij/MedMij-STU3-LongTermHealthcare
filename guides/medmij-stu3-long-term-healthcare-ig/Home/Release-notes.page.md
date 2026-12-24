@@ -1,5 +1,13 @@
 # {{page-title}}
 
+## 1.0.0
+
+| Component                   | Description  | Ticket    |
+| --------------------------- | ------------ | --------- |
+| Functional design           | The cross-domain data services Alert, Blood pressure, Body height, Body temperature, Body weight, Fluid balance, Living situation, Nutrition advice, Payer, Pulse rate and Respiration have been updated to version 1.0.0. | [MC-27](https://medmij.atlassian.net/browse/MC-27), [DOSINZAGE1-1354](https://medmij.atlassian.net/browse/DOSINZAGE1-1354) |
+| Technical design            | The cross-domain data services Alert, Blood pressure, Body height, Body temperature, Body weight, Fluid balance, Living situation, Nutrition advice, Payer, Pulse rate and Respiration have been updated to version 1.0.0. | [MC-27](https://medmij.atlassian.net/browse/MC-27), [DOSINZAGE1-1354](https://medmij.atlassian.net/browse/DOSINZAGE1-1354) |
+| Granular data service index | The following granular data services have been updated: <br/> <ul> <li> Retrieve Long-term Healthcare - Nursing report, version 1.0.0 <ul> <li> The data service id has been updated to 82. </ul> | [DOSINZAGE1-1354](https://medmij.atlassian.net/browse/DOSINZAGE1-1354) |
+
 ## 1.0.0-rc.3
 
 | Component                   | Description  | Ticket    |

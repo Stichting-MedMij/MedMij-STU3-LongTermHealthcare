@@ -7,18 +7,18 @@ topic: NursingReport
 ## Overview
 | | |
 | --- | --- |
-| **Id** | 900000413 |
+| **Id** | 82 |
 | **Data service name without version (English)** | Retrieve Long-term Healthcare - Nursing report |
 | **Data service name without version (Dutch)** | Verzamelen Langdurige Zorg - Dagrapportage |
-| **Data service version** | 1.0.0-rc.3 |
-| **System role(s)** | LZ-NRR-rc.3 (PHR) <br/> LZ-NRB-rc.3 (XIS) |
+| **Data service version** | 1.0.0 |
+| **System role(s)** | LZ-NRR-1.0.0 (PHR) <br/> LZ-NRB-1.0.0 (XIS) |
 | **Used in Implementation Guide(s)** | [Long-term Healthcare](https://simplifier.net/medmij-stu3-long-term-healthcare/) |
 
 ## Functional model
 | | |
 | --- | --- |
 | **CIM** | NursingReport (based on the [ANW v2024.1](https://nuts-foundation.gitbook.io/bolts/anw/v2024.1#id-5.2-wegschrijven-van-informatie) specification) |
-| **Functional version** | 1.0.0-rc.3 |
+| **Functional version** | 1.0.0 |
 
 The Logical Model is included below.
 
@@ -28,7 +28,7 @@ The Logical Model is included below.
 | | |
 | --- | --- |
 | **FHIR profile(s)** | {{pagelink: FHIRProfilesIndex, text: <text>http://medmij.nl/fhir/StructureDefinition/lz-NursingReport</text>, anchor: LzNursingReport}} |
-| **FHIR package** | [medmij.fhir.nl.stu3.longtermhealthcare](https://simplifier.net/packages/medmij.fhir.nl.stu3.longtermhealthcare) version 1.0.0-rc.3 or compatible |
+| **FHIR package** | [medmij.fhir.nl.stu3.longtermhealthcare](https://simplifier.net/packages/medmij.fhir.nl.stu3.longtermhealthcare) version 1.0.0 or compatible |
 | **FHIR version** | STU3 |
 | **Search request** | `GET [base]/Observation?code=http://snomed.info/sct|11591000146107` |
 | **Must Support** | <ul> <li> `.identifier` <li> `.subject` <li> `.effectiveDateTime` <li> `.performer` (including the [practitionerrole-reference](https://simplifier.net/resolve?canonical=http://nictiz.nl/fhir/StructureDefinition/practitionerrole-reference&scope=nictiz.fhir.nl.stu3.zib2017@2.3.2) extension) <li> `.valueString` <li> `.meta.tag` (only the [care type](https://simplifier.net/guide/medmij-stu3-core-ig/Home/Granular-exchange?version=1.3.0#CareType)) |
